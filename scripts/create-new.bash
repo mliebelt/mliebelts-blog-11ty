@@ -38,6 +38,28 @@ while true; do
         continue
     fi
 
+    # Remove superfluous spaces, books are assigned to authors by exact name
+    AUTHOR=$(echo "$AUTHOR" | tr -s '[:space:]' ' ' | sed 's/^ //; s/ $//')
+
+    # Ask before introducing a new author, it could be a typo
+    SIMILAR=$(node "$(dirname "$0")/similar-authors.cjs" "$AUTHOR")
+    STATUS=$?
+    if [ "$STATUS" -eq 3 ]; then
+        echo "'$AUTHOR' is a new author."
+        if [ -n "$SIMILAR" ]; then
+            echo "Similar existing authors:"
+            echo "$SIMILAR" | sed 's/^/  - /'
+        fi
+        echo -n "Continue with '$AUTHOR'? [y/N] "
+        read -r ANSWER
+        if [[ ! "$ANSWER" =~ ^[YyJj]$ ]]; then
+            echo "Skipped, nothing created."
+            continue
+        fi
+    elif [ "$STATUS" -ne 0 ]; then
+        echo "Warning: could not check the author name."
+    fi
+
     # Extract YYMMDD from date (YYYY-MM-DD)
     YEAR=$(echo "$DATE" | cut -d'-' -f1)
     MONTH=$(echo "$DATE" | cut -d'-' -f2)
