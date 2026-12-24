@@ -4,31 +4,13 @@
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
 		<title>{{ title or metadata.title }}</title>
-		<link
-  rel="stylesheet"
-  href="https://ka-p.webawesome.com/kit/26156d7209944224/webawesome@3.5.0/styles/themes/default.css"
-/>
 
-<!-- Native styles/CSS reset -->
-<link rel="stylesheet" href="https://ka-p.webawesome.com/kit/26156d7209944224/webawesome@3.5.0/styles/native.css" />
-
-<!-- CSS utilities -->
-<link rel="stylesheet" href="https://ka-p.webawesome.com/kit/26156d7209944224/webawesome@3.5.0/styles/utilities.css" />
-
-<!-- Web Awesome autoloader -->
-<script
-  type="module"
-  src="https://ka-p.webawesome.com/kit/26156d7209944224/webawesome@3.5.0/webawesome.loader.js"
-></script>
-		<script type="module">
-  		import { setBasePath } from '/dist/webawesome.js';
- 			setBasePath('/dist');
-		</script>
+		<!-- Web Awesome (free version, public CDN): theme, native styles, utilities and component autoloader -->
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@awesome.me/webawesome@3.5.0/dist-cdn/styles/webawesome.css" />
+		<script type="module" src="https://cdn.jsdelivr.net/npm/@awesome.me/webawesome@3.5.0/dist-cdn/webawesome.loader.js"></script>
 
 		<meta name="description" content="{{ description or metadata.description }}">
 		<link rel="icon" href="/favicon-32x32.png" type="image/png">
-		<link rel="stylesheet" href="/dist/styles/webawesome.css" />
-		<script type="module" src="/dist/webawesome.loader.js"></script>
 		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
 		{#- My own stylesheets #}

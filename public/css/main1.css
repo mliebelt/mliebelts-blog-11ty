@@ -56,6 +56,12 @@ wa-button.wa-filled:focus {
 	z-index: 1000;
 }
 
+/* Show only the icon of the active theme in the darkLight button. */
+.wa-dark .wa-light-only,
+html:not(.wa-dark) .wa-dark-only {
+	display: none;
+}
+
 /* Not sure where that belongs to. button-group-toolbar is not used at all. */
 main {
 	margin: 2em;
