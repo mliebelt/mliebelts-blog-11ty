@@ -5,7 +5,7 @@ layout: layouts/post.njk
 path: "/201103"
 category: "Category"
 posttype: "book"
-author: "Anothony Burgess"
+author: "Anthony Burgess"
 cover: "./clockwork.png"
 isbn: "9780241951446"
 tags:

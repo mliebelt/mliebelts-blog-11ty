@@ -1,8 +1,8 @@
 ---
 layout: layouts/author.njk
-name: Peter Brett
-title: Peter Brett
-prename: Peter
-surname: Brett
+name: Anthony Burgess
+title: Anthony Burgess
+prename: Anthony
+surname: Burgess
 ---
 Keine zusätzlichen Informationen verfügbar für diesen Autor.

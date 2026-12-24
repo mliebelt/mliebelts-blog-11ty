@@ -5,7 +5,7 @@ layout: layouts/post.njk
 path: "/200723"
 category: "Category"
 posttype: "book"
-author: "Jeffrey  Archer"
+author: "Jeffrey Archer"
 cover: "./spiel-zeit.png"
 isbn: "B00QZELL0S"
 tags:

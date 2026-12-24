@@ -5,7 +5,7 @@ layout: layouts/post.njk
 path: '/190725'
 category: 'Category'
 posttype: 'book'
-author: 'Peter Brett'
+author: 'Peter V. Brett'
 cover: './lied-dunkelheit.png'
 isbn: '3453524764'
 tags:

@@ -5,7 +5,7 @@ layout: layouts/post.njk
 path: "/200730"
 category: "Category"
 posttype: "book"
-author: "Jeffrey  Archer"
+author: "Jeffrey Archer"
 cover: "./vermaechtnis-vater.png"
 isbn: "3453471350"
 tags:
