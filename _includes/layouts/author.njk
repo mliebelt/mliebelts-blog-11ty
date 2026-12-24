@@ -21,7 +21,10 @@ layout: layouts/base.njk
        {% if tagline %}<p class="author-tagline">{{ tagline }}</p>{% endif %}
       <ul class="author-meta">
         {% if email %}<li>Email: {{ email }}</li>{% endif %}
-        {% if website %}<li>Website: <a href="{{ website }}">{{ website }}</a></li>{% endif %}
+        {% if birthday %}<li>Geboren: {{ birthday | germanDate }}</li>{% endif %}
+        {% set site = website or homepage %}
+        {% if site %}<li>Website: <a href="{{ site }}">{{ site }}</a></li>{% endif %}
+        {% if wiki %}<li>Wikipedia: <a href="{{ wiki }}">{{ name }}</a></li>{% endif %}
       </ul>
     </div>
   </header>
