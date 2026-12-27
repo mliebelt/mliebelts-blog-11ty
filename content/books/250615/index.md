@@ -6,7 +6,7 @@ category: "Category"
 posttype: "book"
 author: "James Carol"
 cover: "./hush.png"
-isbn: "B00UM0A2RE"
+isbn: "9783423432191"
 tags:
   - "krimi"
 layout: layouts/post.njk

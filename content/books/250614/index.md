@@ -6,7 +6,7 @@ category: "Category"
 posttype: "book"
 author: "James Carol"
 cover: "./presumed.png"
-isbn: "B00UM0A2RE"
+isbn: "9783423426176"
 tags:
   - "krimi"
 layout: layouts/post.njk
