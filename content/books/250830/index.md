@@ -8,7 +8,9 @@ author: "Andreas Eschbach"
 cover: "./aqua.png"
 isbn: "978-3-401-51264-8"
 tags:
-  - "fantasy"
+  - "jugend"
+  - "sf"
+  - "reihe"
 layout: layouts/post.njk
 
 ---
