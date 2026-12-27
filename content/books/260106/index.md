@@ -9,7 +9,7 @@ author: "Adrian Tchaikovsky"
 cover: "./scherben.png"
 isbn: "978-3-453-32182-3"
 tags:
-  - "science-fiction"
+  - "sf"
 reread: []
 ---
 

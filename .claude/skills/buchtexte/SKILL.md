@@ -1,0 +1,85 @@
+---
+name: buchtexte
+description: Texte für den Bücherblog schreiben und veröffentlichen. Verwenden, wenn Markus an Buchtexten arbeiten will, Stichworte zu einem gelesenen Buch liefert, Tags für Bücher vergeben oder Bücher von content/books-staging nach content/books verschieben möchte.
+---
+
+# Buchtexte für den Blog
+
+Aus Markus' Stichworten werden kurze, persönliche Buchtexte auf Deutsch. Gearbeitet wird in
+Gruppen von 3 bis 5 Büchern, immer von alt nach neu.
+
+## Grundregeln
+
+- **Die Meinung kommt von Markus.** Nie ein Urteil, ein Gefühl oder eine Leseerinnerung erfinden.
+  Fehlt die Einschätzung in den Stichworten, nachfragen.
+- **Handlung nicht raten.** Nur verwenden, was in den Stichworten steht oder in einer Quelle
+  nachgelesen wurde. Unsicheres im Entwurf markieren und nachfragen.
+- **Klappentexte nicht als eigenen Text ausgeben.** Mit eigenen Worten zusammenfassen. Ein kurzes
+  Zitat ist möglich, wenn es als solches erkennbar ist ("Wie sagt doch Thalia: ...").
+- **Nicht spoilern.** Ausgangslage und Konflikt ja, Auflösung nein.
+- Veröffentlicht wird erst, wenn Markus die Texte freigegeben hat.
+
+## Ablauf
+
+### 1. Stichworte sammeln
+
+Die ältesten Bücher in `content/books-staging` ohne Text heraussuchen und prüfen, ob in der
+`index.md` schon Stichworte stehen. Sonst pro Buch fragen:
+
+1. Worum geht es (Hauptfigur, Ausgangslage, Konflikt)?
+2. Was hat gefallen, was nicht?
+3. Gibt es einen persönlichen Bezug (Empfehlung, Reihe, andere Bücher der Autorin oder des Autors)?
+4. Fazit: Empfehlung, weiterlesen, Finger weg?
+
+Halbe Sätze genügen. Erinnert sich Markus kaum noch, darf der Text das offen sagen.
+
+### 2. Text entwerfen
+
+| Teil | Inhalt |
+|---|---|
+| Überschrift `##` | Eigene kurze Überschrift, nicht der Buchtitel: Eindruck, Frage oder Einordnung |
+| Einleitung | 1 bis 2 Sätze: Eindruck, Bezug zur Reihe oder zum Autor. Darf entfallen |
+| Handlung | Ausgangslage und Konflikt, gern mit offener Frage am Ende |
+| Einschätzung | Figuren, Spannung, Erzählweise, dann das Fazit |
+
+- **Länge:** 2 bis 3 Absätze, rund 90 bis 200 Wörter, im Mittel etwa 135.
+- Einleitung und Handlung stehen oft im selben Absatz. Das Muster ist kein starres Schema.
+
+**Ton:** locker, gesprochen, direkt, mit Ich-Form in der Einschätzung. Typisch sind
+- Einschübe in Klammern: "(wird nicht verraten)"
+- Fragen: "Worum geht es?", "Kann das gut gehen?"
+- eine Überschrift, die im ersten Satz weiterläuft: "## Eine neue Reihe" / "... mit einem interessanten Mix an Themen."
+- verkürzte Sätze: "Schön erzählt, und ..."
+- ein knapper Schluss: "Großes Kino!", "Den Fortsetzungsband spare ich mir."
+
+Diese Mittel sparsam einsetzen, nicht alle in einem Text, und die Beispiele nicht wörtlich
+wiederholen. Kritik bleibt stehen und wird nicht geglättet. Keine Werbesprache.
+Tippfehler aus alten Texten nicht nachahmen.
+
+Vor dem ersten Entwurf einer Sitzung zwei bis drei Texte als Stilprobe lesen, zum Beispiel
+`content/books/250808`, `250902` und `260223`.
+
+### 3. Tags vergeben
+
+Ein Genre pro Buch, höchstens zwei. Vorhandene Tags verwenden:
+`fantasy`, `roman`, `krimi`, `thriller`, `sf`, `sachbuch`, `kinder`, `jugend`.
+Zusätzlich `reihe`, wenn das Buch zu einer Reihe gehört.
+
+Neue Tags nur nach Rückfrage. Vorschläge zusammen mit den Entwürfen zeigen.
+
+### 4. Freigabe und Veröffentlichung
+
+1. Entwürfe der Gruppe in die `index.md` schreiben und Markus zeigen, Änderungen einarbeiten.
+2. Prüfen: Text, Tags, Cover (Datei vorhanden), ISBN, Datum und Autor sind gefüllt, keine Stichworte übrig.
+3. Nach der Freigabe jedes Buch verschieben: `git mv content/books-staging/JJMMTT content/books/JJMMTT`.
+   Vorher sicherstellen, dass das Ziel noch nicht existiert.
+4. Bauen mit `npx eleventy --quiet` und den Exit-Code prüfen. Der Build legt für neue Autoren
+   Seiten in `content/authors` an, diese gehören mit in den Commit. Warnungen zu ähnlichen
+   Autorennamen beachten.
+5. Auf `main` committen und pushen, sofern Markus dem für diese Gruppe zugestimmt hat.
+
+## Hilfsmittel
+
+- Neue Bücher anlegen: `node scripts/import-storygraph.cjs <datei>.csv --since JJJJ-MM-TT --write`
+- Cover holen: `node scripts/fetch-covers.cjs --write`, einzeln aus der Zwischenablage mit `--clipboard JJMMTT`
+- Wurde ein Buch erneut gelesen, bekommt der vorhandene Eintrag das Datum: `reread: ["JJJJ-MM-TT"]`

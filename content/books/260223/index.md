@@ -10,7 +10,7 @@ cover: "./reset.png"
 isbn: "978-3-423-28472-1"
 tags:
   - "thriller"
-  - "science-fiction"
+  - "sf"
 reread: []
 ---
 

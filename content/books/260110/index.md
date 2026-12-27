@@ -9,7 +9,7 @@ author: "Ernest Cline"
 cover: "./ready.png"
 isbn: "978-3-596-70664-8"
 tags:
-  - "science-fiction"
+  - "sf"
 reread: []
 ---
 
