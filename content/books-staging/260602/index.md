@@ -6,7 +6,7 @@ path: "/260602"
 category: ""
 posttype: "book"
 author: "Tad Williams"
-cover: ""
+cover: "./mountain-black.jpg"
 isbn: "9780886779061"
 tags: []
 reread: []

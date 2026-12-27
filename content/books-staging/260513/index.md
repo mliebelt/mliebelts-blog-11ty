@@ -6,7 +6,7 @@ path: "/260513"
 category: ""
 posttype: "book"
 author: "Aldous Huxley"
-cover: ""
+cover: "./schoene-neue.jpg"
 isbn: "9783596200269"
 tags: []
 reread: []

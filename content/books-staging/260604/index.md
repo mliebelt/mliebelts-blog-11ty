@@ -6,7 +6,7 @@ path: "/260604"
 category: ""
 posttype: "book"
 author: "Ivar Leon Menger"
-cover: ""
+cover: "./tower.jpg"
 isbn: "9783423447966"
 tags: []
 reread: []

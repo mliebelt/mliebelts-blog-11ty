@@ -6,7 +6,7 @@ path: "/261024"
 category: ""
 posttype: "book"
 author: "Jules B. Asches"
-cover: ""
+cover: "./cold-creeps.jpg"
 isbn: "9783989011007"
 tags: []
 reread: []

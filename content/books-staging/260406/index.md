@@ -6,7 +6,7 @@ path: "/260406"
 category: ""
 posttype: "book"
 author: "Maggie Stiefvater"
-cover: ""
+cover: "./spiegel-wissen.jpg"
 isbn: "9783785583302"
 tags:
   - "fantasy"

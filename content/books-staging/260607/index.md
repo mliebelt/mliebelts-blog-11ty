@@ -6,7 +6,7 @@ path: "/260607"
 category: ""
 posttype: "book"
 author: "Maja Göpel"
-cover: ""
+cover: "./koennen-auch.jpg"
 isbn: "9783550201615"
 tags: []
 reread: []

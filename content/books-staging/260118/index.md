@@ -6,7 +6,7 @@ path: "/260118"
 category: ""
 posttype: "book"
 author: "Caroline Wahl"
-cover: ""
+cover: "./22-bahnen.jpg"
 isbn: "9783832168032"
 tags:
   - "roman"

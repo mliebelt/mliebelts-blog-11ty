@@ -6,7 +6,7 @@ path: "/260514"
 category: ""
 posttype: "book"
 author: "Andrzej Sapkowski"
-cover: ""
+cover: "./zeit-verachtung.jpg"
 isbn: "9783423262453"
 tags: []
 reread: []

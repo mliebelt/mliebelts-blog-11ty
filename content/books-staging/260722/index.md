@@ -6,7 +6,7 @@ path: "/260722"
 category: ""
 posttype: "book"
 author: "James Krüss"
-cover: ""
+cover: "./timm-thaler.jpg"
 isbn: "9783789140273"
 tags: []
 reread: []

@@ -6,7 +6,7 @@ path: "/260330"
 category: ""
 posttype: "book"
 author: "Michael Connelly"
-cover: ""
+cover: "./echo-park.jpg"
 isbn: "9780316734950"
 tags:
   - "thriller"

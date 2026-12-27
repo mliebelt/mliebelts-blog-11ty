@@ -6,7 +6,7 @@ path: "/260621"
 category: ""
 posttype: "book"
 author: "Eva Björg Ægisdóttir"
-cover: ""
+cover: "./verlassen.jpg"
 isbn: "9783462006926"
 tags: []
 reread: []

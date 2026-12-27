@@ -6,7 +6,7 @@ path: "/261116"
 category: ""
 posttype: "book"
 author: "Sebastian Fitzek"
-cover: ""
+cover: "./erste-letzte.jpg"
 isbn: "9783426283868"
 tags: []
 reread: []

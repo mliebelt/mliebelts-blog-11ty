@@ -6,7 +6,7 @@ path: "/260820"
 category: ""
 posttype: "book"
 author: "Tad Williams"
-cover: ""
+cover: "./sea-silver.jpg"
 isbn: "9780886779771"
 tags: []
 reread: []

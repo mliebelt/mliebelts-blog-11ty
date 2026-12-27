@@ -6,7 +6,7 @@ path: "/260325"
 category: ""
 posttype: "book"
 author: "Yōko Ogawa"
-cover: ""
+cover: "./schwimmen-elefanten.jpg"
 isbn: "9783954380138"
 tags:
   - "roman"

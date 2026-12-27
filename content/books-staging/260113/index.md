@@ -6,7 +6,7 @@ path: "/260113"
 category: ""
 posttype: "book"
 author: "Marc Raabe"
-cover: ""
+cover: "./schluessel-17.jpg"
 isbn: "9783945386958"
 tags:
   - "thriller"

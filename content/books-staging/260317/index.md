@@ -6,7 +6,7 @@ path: "/260317"
 category: ""
 posttype: "book"
 author: "Brandon Sanderson"
-cover: ""
+cover: "./stuerme-zorns.jpg"
 isbn: "9783453267480"
 tags:
   - "fantasy"

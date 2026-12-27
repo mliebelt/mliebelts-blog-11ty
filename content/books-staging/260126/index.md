@@ -6,7 +6,7 @@ path: "/260126"
 category: ""
 posttype: "book"
 author: "Andreas Eschbach"
-cover: ""
+cover: "./submarin.jpg"
 isbn: "9783401512105"
 tags:
   - "fantasy"

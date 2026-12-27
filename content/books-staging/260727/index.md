@@ -6,7 +6,7 @@ path: "/260727"
 category: ""
 posttype: "book"
 author: "Astrid Lindgren"
-cover: ""
+cover: "./mio-mio.jpg"
 isbn: "9783789106910"
 tags: []
 reread: []

@@ -6,7 +6,7 @@ path: "/260131"
 category: ""
 posttype: "book"
 author: "Neil Gaiman"
-cover: ""
+cover: "./coraline.jpg"
 isbn: "9780061139376"
 tags:
   - "fantasy"

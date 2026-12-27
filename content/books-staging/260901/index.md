@@ -6,7 +6,7 @@ path: "/260901"
 category: ""
 posttype: "book"
 author: "Dale Carnegie"
-cover: ""
+cover: "./win-friends.jpg"
 isbn: "9781982171476"
 tags: []
 reread: []

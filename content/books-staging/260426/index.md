@@ -6,7 +6,7 @@ path: "/260426"
 category: ""
 posttype: "book"
 author: "Andrzej Sapkowski"
-cover: ""
+cover: "./erbe-elfen.jpg"
 isbn: "9783423247542"
 tags:
   - "fantasy"

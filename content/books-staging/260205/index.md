@@ -6,7 +6,7 @@ path: "/260205"
 category: ""
 posttype: "book"
 author: "Haylen Beck"
-cover: ""
+cover: "./ohne-spur.jpg"
 isbn: "9783423217644"
 tags:
   - "thriller"

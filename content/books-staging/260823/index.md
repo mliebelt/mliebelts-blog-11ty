@@ -6,7 +6,7 @@ path: "/260823"
 category: ""
 posttype: "book"
 author: "Lynn Austin"
-cover: ""
+cover: "./fionas-geheimnisse.jpg"
 isbn: "9783868270228"
 tags: []
 reread: []
