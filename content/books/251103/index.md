@@ -10,6 +10,7 @@ cover: "./lichts.png"
 isbn: "978-3-453-31823-6"
 tags:
   - "fantasy"
+  - "reihe"
 reread: []
 ---
 

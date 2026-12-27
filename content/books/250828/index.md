@@ -9,6 +9,7 @@ cover: "./weg.png"
 isbn: "978-3-453-31710-9"
 tags:
   - "fantasy"
+  - "reihe"
 layout: layouts/post.njk
 
 ---

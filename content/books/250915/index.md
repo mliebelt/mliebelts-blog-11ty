@@ -9,6 +9,7 @@ cover: "./pfad.png"
 isbn: "978-3-453-31768-0"
 tags:
   - "fantasy"
+  - "reihe"
 layout: layouts/post.njk
 
 ---
