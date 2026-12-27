@@ -16,6 +16,14 @@ layout: layouts/base.njk
 	<div class="post-content">
 		{{ content | safe }}
 
+		{%- for item in series | resolveSeries(collections.posts) | seriesOfBook(page.fileSlug) %}
+		<details class="series">
+			<summary>Reihe: {{ item.name }}, {{ item.read }} von {{ item.volumes.length }} gelesen{% if item.state == "dropped" %}, abgebrochen{% endif %}</summary>
+			{% include "series-volumes.njk" %}
+			<p><a href="/reihen/#{{ item.id }}">Alle Reihen</a></p>
+		</details>
+		{%- endfor %}
+
 		<div class="post-metadata wa-gap-l">
 			<div><time datetime="{{ page.date | htmlDateString }}">{{ page.date | germanDate }}</time></div>
 			{%- if reread and reread.length %}

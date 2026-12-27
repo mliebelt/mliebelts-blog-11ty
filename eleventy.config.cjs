@@ -13,6 +13,7 @@ const { compress } = require("eleventy-plugin-compress");
 const pluginDrafts = require("./eleventy.config.drafts.cjs");
 const pluginImages = require("./eleventy.config.images.cjs");
 const pluginAuthors = require("./eleventy.config.authors.cjs");
+const pluginSeries = require("./eleventy.config.series.cjs");
 
 /** @param {import('@11ty/eleventy').UserConfig} eleventyConfig */
 module.exports = function (eleventyConfig) {
@@ -49,6 +50,7 @@ module.exports = function (eleventyConfig) {
 	// Add image shortcode
 	eleventyConfig.addAsyncShortcode("image", imageShortcode);
 	eleventyConfig.addPlugin(pluginAuthors);
+	eleventyConfig.addPlugin(pluginSeries);
 
 	eleventyConfig.addDataExtension("js", (contents) => {
 		const result = require("./" + contents);

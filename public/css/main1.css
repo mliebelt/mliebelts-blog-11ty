@@ -166,3 +166,29 @@ wa-flank {
 .read-date {
 	font-size: 0.7em;
 }
+
+/* Book series */
+.series {
+    margin: 1em 0;
+}
+.series .series-volumes {
+    list-style: none;
+    padding: 0;
+    margin: 0.5em 0;
+}
+.series-volumes li {
+    display: flex;
+    gap: 0.75em;
+}
+.series-nr {
+    flex: 0 0 4.5em;
+}
+.series-unread {
+    color: var(--wa-color-text-quiet, #767676);
+}
+.series .series-volumes li {
+    margin: 0;
+}
+section.series {
+    margin-bottom: 2em;
+}

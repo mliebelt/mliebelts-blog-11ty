@@ -1,0 +1,43 @@
+[
+	{
+		"id": "sturmlicht",
+		"name": "Die Sturmlicht-Chroniken",
+		"author": "Brandon Sanderson",
+		"volumes": [
+			{ "nr": 1, "title": "Der Weg der Könige", "book": "250828" },
+			{ "nr": 2, "title": "Der Pfad der Winde", "book": "250915" },
+			{ "nr": 3, "title": "Die Worte des Lichts", "book": "251103" },
+			{ "nr": 4, "title": "Die Stürme des Zorns", "book": "260317" },
+			{ "nr": 7, "title": "Die Tänzerin am Abgrund", "note": "Kurzroman" },
+			{ "nr": 5, "title": "Der Ruf der Klingen" },
+			{ "nr": 6, "title": "Die Splitter der Macht" },
+			{ "nr": 10, "title": "Der Splitter der Dämmerung", "note": "Kurzroman" },
+			{ "nr": 8, "title": "Der Rhythmus des Krieges" },
+			{ "nr": 9, "title": "Der Turm der Lichter" },
+			{ "nr": 11, "title": "Winde und Wahrheit" },
+			{ "nr": 12, "title": "Der Kampf der Meister" }
+		]
+	},
+	{
+		"id": "tom-babylon",
+		"name": "Tom Babylon",
+		"author": "Marc Raabe",
+		"volumes": [
+			{ "nr": 1, "title": "Schlüssel 17", "book": "260113" },
+			{ "nr": 2, "title": "Zimmer 19" },
+			{ "nr": 3, "title": "Die Hornisse" },
+			{ "nr": 4, "title": "Violas Versteck" }
+		]
+	},
+	{
+		"id": "aquamarin",
+		"name": "Aquamarin-Trilogie",
+		"author": "Andreas Eschbach",
+		"dropped": true,
+		"volumes": [
+			{ "nr": 1, "title": "Aquamarin", "book": "250830" },
+			{ "nr": 2, "title": "Submarin", "book": "260126" },
+			{ "nr": 3, "title": "Ultramarin" }
+		]
+	}
+]

@@ -63,16 +63,31 @@ Vor dem ersten Entwurf einer Sitzung zwei bis drei Texte als Stilprobe lesen, zu
 
 Ein Genre pro Buch, höchstens zwei. Vorhandene Tags verwenden:
 `fantasy`, `roman`, `krimi`, `thriller`, `sf`, `sachbuch`, `kinder`, `jugend`.
-Zusätzlich `reihe`, wenn das Buch zu einer Reihe gehört.
+Zusätzlich `reihe`, wenn das Buch zu einer Reihe gehört (dann auch Schritt 4).
 
 Neue Tags nur nach Rückfrage. Vorschläge zusammen mit den Entwürfen zeigen.
 
-### 4. Freigabe und Veröffentlichung
+### 4. Reihe pflegen
+
+Reihen stehen in `_data/series.json`, nicht im Buch selbst. Daraus entstehen der Kasten auf der
+Buchseite und die Seite `/reihen/`. Eine Autorin oder ein Autor kann mehrere Reihen haben, jede
+ist ein eigener Eintrag mit eigener `id`.
+
+- **Reihe schon erfasst:** beim gelesenen Band `"book": "JJMMTT"` ergänzen (Ordnername in `content/books`).
+- **Neue Reihe:** `id`, `name`, `author` und alle Bände anlegen. Titel und Reihenfolge nachschlagen
+  (am besten beim Verlag), nicht aus dem Gedächtnis. Frühere Bände, die schon im Blog sind, gleich verknüpfen.
+- Die Bände stehen in Lesereihenfolge. `nr` ist die Nummer des Verlags und kann davon abweichen.
+  `note` ist ein optionaler Zusatz wie "Kurzroman".
+- Will Markus nicht weiterlesen, bekommt die Reihe `"dropped": true`. Das entscheidet Markus.
+- Erst zusammen mit dem Verschieben eintragen: Ein Verweis auf ein Buch, das noch in
+  `content/books-staging` liegt, bricht den Build ab.
+
+### 5. Freigabe und Veröffentlichung
 
 1. Entwürfe der Gruppe in die `index.md` schreiben und Markus zeigen, Änderungen einarbeiten.
 2. Prüfen: Text, Tags, Cover (Datei vorhanden), ISBN, Datum und Autor sind gefüllt, keine Stichworte übrig.
 3. Nach der Freigabe jedes Buch verschieben: `git mv content/books-staging/JJMMTT content/books/JJMMTT`.
-   Vorher sicherstellen, dass das Ziel noch nicht existiert.
+   Vorher sicherstellen, dass das Ziel noch nicht existiert. Danach Reihen in `_data/series.json` eintragen.
 4. Bauen mit `npx eleventy --quiet` und den Exit-Code prüfen. Der Build legt für neue Autoren
    Seiten in `content/authors` an, diese gehören mit in den Commit. Warnungen zu ähnlichen
    Autorennamen beachten.

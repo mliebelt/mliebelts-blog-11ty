@@ -3,7 +3,7 @@ layout: layouts/base.njk
 title: "Über mich"
 eleventyNavigation:
   key: Über mich
-  order: 3
+  order: 4
   icon: face-smile
 ---
 # Über mich

@@ -1,0 +1,28 @@
+---
+layout: layouts/home.njk
+title: Reihen
+permalink: /reihen/
+eleventyNavigation:
+  key: Reihen
+  order: 3
+  icon: layer-group
+---
+<h1>Reihen</h1>
+
+<p>Bücher, die zu einer Reihe gehören, jeweils in der Reihenfolge, in der man sie lesen sollte.
+Bände mit Link habe ich gelesen, die grauen noch nicht.</p>
+
+{% set allSeries = series | resolveSeries(collections.posts) %}
+{% for group in [["open", "Noch nicht zu Ende gelesen"], ["complete", "Komplett gelesen"], ["dropped", "Abgebrochen"]] %}
+{% set items = allSeries | seriesByState(group[0]) %}
+{% if items.length %}
+<h2>{{ group[1] }}</h2>
+{% for item in items %}
+<section class="series" id="{{ item.id }}">
+	<h3>{{ item.name }}</h3>
+	<p><a href="/authors/{{ item.author | customSlugify }}/">{{ item.author }}</a>, {{ item.read }} von {{ item.volumes.length }} gelesen</p>
+	{% include "series-volumes.njk" %}
+</section>
+{% endfor %}
+{% endif %}
+{% endfor %}
