@@ -104,7 +104,11 @@ module.exports = function (eleventyConfig) {
 
 	// Filters
 	eleventyConfig.addFilter("germanDate", (dateObj) => {
-		return DateTime.fromJSDate(dateObj, { zone: "utc" }).toLocaleString(DateTime.DATE_FULL, { locale: "de" });
+		// Dates in quotes in the front matter (e.g. reread) arrive as ISO strings
+		const date = typeof dateObj === "string"
+			? DateTime.fromISO(dateObj, { zone: "utc" })
+			: DateTime.fromJSDate(dateObj, { zone: "utc" });
+		return date.toLocaleString(DateTime.DATE_FULL, { locale: "de" });
 	});
 
 	eleventyConfig.addFilter("dateFormat", (date, format, locale) => {

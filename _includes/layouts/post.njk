@@ -18,6 +18,9 @@ layout: layouts/base.njk
 
 		<div class="post-metadata wa-gap-l">
 			<div><time datetime="{{ page.date | htmlDateString }}">{{ page.date | germanDate }}</time></div>
+			{%- if reread and reread.length %}
+			<div>Erneut gelesen: {% for day in reread %}<time datetime="{{ day }}">{{ day | germanDate }}</time>{% endfor %}</div>
+			{%- endif %}
 				{%- for tag in tags | filterTagList %}
 				{%- set tagUrl %}/tags/{{ tag | slugify }}/{% endset %}
 				<div><a href="{{ tagUrl }}" class="post-tag">{{ tag }}</a>{%- if not loop.last %}, {% endif %}</div>

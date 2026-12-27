@@ -25,6 +25,7 @@ layout: layouts/base.njk
         {% set site = website or homepage %}
         {% if site %}<li>Website: <a href="{{ site }}">{{ site }}</a></li>{% endif %}
         {% if wiki %}<li>Wikipedia: <a href="{{ wiki }}">{{ name }}</a></li>{% endif %}
+        <li><a href="https://www.thalia.de/suche?filterPATHROOT=&sq={{ name | urlencode }}" target="_blank" rel="noopener noreferrer">Bücher bei Thalia suchen</a></li>
       </ul>
     </div>
   </header>
