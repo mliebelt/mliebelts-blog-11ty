@@ -7,7 +7,7 @@ category: ""
 posttype: "book"
 author: "Maggie Stiefvater"
 cover: "./spiegel-wissen.jpg"
-isbn: "9783785583302"
+isbn: "9783426529003"
 tags:
   - "fantasy"
 reread: []

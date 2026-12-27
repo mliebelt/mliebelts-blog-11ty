@@ -7,7 +7,7 @@ category: ""
 posttype: "book"
 author: "Marc Raabe"
 cover: "./schluessel-17.jpg"
-isbn: "9783945386958"
+isbn: "9783548290997"
 tags:
   - "thriller"
 reread: []

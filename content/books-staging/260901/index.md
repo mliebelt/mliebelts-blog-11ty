@@ -7,7 +7,7 @@ category: ""
 posttype: "book"
 author: "Dale Carnegie"
 cover: "./win-friends.jpg"
-isbn: "9781982171476"
+isbn: "9783690661096"
 tags: []
 reread: []
 ---
