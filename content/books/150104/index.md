@@ -10,6 +10,7 @@ cover: "./waechtertag.png"
 isbn: "978-3453532007"
 tags:
   - "fantasy"
+  - "reihe"
 ---
 
 ## Weiter Wächter ...

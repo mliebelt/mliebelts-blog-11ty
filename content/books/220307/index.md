@@ -10,6 +10,7 @@ cover: "./stillewasser.png"
 isbn: "978-3-570-31442-5"
 tags:
   - "fantasy"
+  - "reihe"
 
 ---
 ## Teil 2 von Izara

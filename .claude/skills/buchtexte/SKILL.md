@@ -74,6 +74,7 @@ Buchseite und die Seite `/reihen/`. Eine Autorin oder ein Autor kann mehrere Rei
 ist ein eigener Eintrag mit eigener `id`.
 
 - **Reihe schon erfasst:** beim gelesenen Band `"book": "JJMMTT"` ergänzen (Ordnername in `content/books`).
+- **Gelesen, aber ohne Text im Blog:** `"read": true` statt `"book"`. Nur setzen, wenn Markus es bestätigt.
 - **Neue Reihe:** `id`, `name`, `author` und alle Bände anlegen. Titel und Reihenfolge nachschlagen
   (am besten beim Verlag), nicht aus dem Gedächtnis. Frühere Bände, die schon im Blog sind, gleich verknüpfen.
 - Die Bände stehen in Lesereihenfolge. `nr` ist die Nummer des Verlags und kann davon abweichen.

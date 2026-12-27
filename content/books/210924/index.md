@@ -10,6 +10,7 @@ cover: "./izara.png"
 isbn: "B076PGQ8V8"
 tags:
   - "fantasy"
+  - "reihe"
 
 ---
 ## Komplexes Setup

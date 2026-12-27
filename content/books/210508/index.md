@@ -10,6 +10,7 @@ cover: "./ewigkeit.png"
 isbn: "3453522559"
 tags:
   - "fantasy"
+  - "reihe"
 
 ---
 ## Die Serie geht weiter

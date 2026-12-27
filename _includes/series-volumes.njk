@@ -1,13 +1,14 @@
 <ul class="series-volumes">
 	{%- for volume in item.volumes %}
-	<li{% if not volume.book %} class="series-unread"{% endif %}>
+	<li{% if not volume.read %} class="series-unread"{% endif %}>
 		<span class="series-nr">Band {{ volume.nr }}</span>
 		<span>
 			{%- if volume.book and volume.book == page.fileSlug %}<strong aria-current="page">{{ volume.title }}</strong>
 			{%- elif volume.url %}<a href="{{ volume.url }}">{{ volume.title }}</a>
 			{%- else %}{{ volume.title }}{% endif %}
 			{%- if volume.note %} ({{ volume.note }}){% endif %}
-			{%- if not volume.book %}<span class="wa-visually-hidden">, noch nicht gelesen</span>{% endif -%}
+			{%- if volume.read and not volume.book %} (gelesen, ohne Text){% endif %}
+			{%- if not volume.read %}<span class="wa-visually-hidden">, noch nicht gelesen</span>{% endif -%}
 		</span>
 	</li>
 	{%- endfor %}

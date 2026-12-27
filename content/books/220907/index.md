@@ -1,5 +1,5 @@
 ---
-title: "Sturmluft"
+title: "Izara - Sturmluft"
 date: "2022-09-07"
 layout: layouts/post.njk
 path: "/220907"
@@ -10,6 +10,7 @@ cover: "./sturmluft.png"
 isbn: "9783522654098"
 tags:
   - "fantasy"
+  - "reihe"
 
 ---
 ## Izara 3

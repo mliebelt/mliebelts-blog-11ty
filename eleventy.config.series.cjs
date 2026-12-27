@@ -1,8 +1,8 @@
 // Book series, maintained in _data/series.json.
 //
 // Volumes are listed in reading order. "book" is the folder name in content/books and marks
-// a volume as read, "nr" is the publisher's number. "dropped": true marks a series that will
-// not be continued.
+// a volume as read, "read": true does the same for a volume without a text in the blog.
+// "nr" is the publisher's number. "dropped": true marks a series that will not be continued.
 module.exports = (eleventyConfig) => {
 	// Adds the state and the URLs of the books. Unknown books stop the build.
 	eleventyConfig.addFilter("resolveSeries", (allSeries, posts) => {
@@ -12,9 +12,9 @@ module.exports = (eleventyConfig) => {
 				if (volume.book && !urls.has(volume.book)) {
 					throw new Error(`series.json: "${volume.title}" refers to unknown book ${volume.book}`);
 				}
-				return { ...volume, url: urls.get(volume.book) };
+				return { ...volume, read: Boolean(volume.book || volume.read), url: urls.get(volume.book) };
 			});
-			const read = volumes.filter((volume) => volume.book).length;
+			const read = volumes.filter((volume) => volume.read).length;
 			const state = read === volumes.length ? "complete" : series.dropped ? "dropped" : "open";
 			return { ...series, volumes, read, state };
 		});
