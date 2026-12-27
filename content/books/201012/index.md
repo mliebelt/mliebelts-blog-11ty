@@ -7,7 +7,7 @@ category: "Category"
 posttype: "book"
 author: "Peter V. Brett"
 cover: "./flammen.png"
-isbn: ""
+isbn: "9783453524743"
 tags:
   - "fantasy"
   - reihe

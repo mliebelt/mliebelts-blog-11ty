@@ -7,6 +7,7 @@ category: "Category"
 posttype: "book"
 author: "Sally Green"
 cover: "./half-bad.png"
+isbn: "9783570158425"
 tags:
   - "fantasy"
 reread: []

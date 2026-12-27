@@ -5,8 +5,9 @@ layout: layouts/post.njk
 path: "/141013"
 category: "Category"
 posttype: "book"
-author: "Tim Butcher"
+author: "Jim Butcher"
 cover: "./grabesruh.png"
+isbn: "9783734163371"
 tags:
   - "fantasy"
   - "reihe"
