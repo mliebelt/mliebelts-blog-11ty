@@ -9,6 +9,7 @@ cover: "./lilie.jpg"
 isbn: "9783732002115"
 tags:
   - "roman"
+  - "reihe"
 layout: layouts/post.njk
 
 ---

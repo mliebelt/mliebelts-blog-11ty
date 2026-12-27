@@ -10,6 +10,7 @@ cover: "./schaendung.png"
 isbn: "9783423415590"
 tags:
   - "thriller"
+  - "reihe"
 
 ---
 ## Sonderdezernat 2

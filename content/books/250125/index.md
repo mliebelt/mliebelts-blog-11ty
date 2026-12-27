@@ -9,6 +9,7 @@ cover: "./verheissung.png"
 isbn: "9783423426978"
 tags:
   - "thriller"
+  - "reihe"
 layout: layouts/post.njk
 
 ---

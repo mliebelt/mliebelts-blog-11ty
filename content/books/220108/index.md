@@ -10,6 +10,7 @@ cover: "./meisterin.png"
 isbn: "978-3-442-24396-9"
 tags:
   - "fantasy"
+  - "reihe"
 
 ---
 ## Teil 3 der Serie

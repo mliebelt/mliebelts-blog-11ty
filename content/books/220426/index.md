@@ -10,6 +10,7 @@ cover: "./baer.png"
 isbn: "978-3-453-32003-1"
 tags:
   - "fantasy"
+  - "reihe"
 
 ---
 ## Ein Märchen

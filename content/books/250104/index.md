@@ -9,6 +9,7 @@ cover: "./stadt.png"
 isbn: "9783641268657"
 tags:
   - "fantasy"
+  - "reihe"
 layout: layouts/post.njk
 
 ---

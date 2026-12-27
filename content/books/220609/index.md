@@ -10,6 +10,7 @@ cover: "./winterkoenig.png"
 isbn: "9783641095703"
 tags:
   - "fantasy"
+  - "reihe"
 
 ---
 ## Fortsetzung im Mittelalter

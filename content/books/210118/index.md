@@ -10,6 +10,7 @@ cover: "./apo.png"
 isbn: "9783958352506"
 tags:
   - "fantasy"
+  - "reihe"
 
 ---
 ## Gelungene Fortsetzung

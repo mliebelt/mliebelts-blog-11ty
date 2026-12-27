@@ -9,6 +9,7 @@ cover: "./stille.png"
 isbn: "9783426454619"
 tags:
   - "thriller"
+  - "reihe"
 layout: layouts/post.njk
 
 ---

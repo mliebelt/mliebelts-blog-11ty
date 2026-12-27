@@ -10,6 +10,7 @@ cover: "./seelen-nacht.png"
 isbn: "B008KSOS66"
 tags:
   - "fantasy"
+  - "reihe"
 
 ---
 ## Hexen und Vampire

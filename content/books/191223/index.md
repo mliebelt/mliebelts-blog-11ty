@@ -10,6 +10,7 @@ cover: "./drei-sonnen.png"
 isbn: "9783453317161"
 tags:
   - "sf"
+  - "reihe"
 ---
 ## Ein Science Fiction aus China?
 

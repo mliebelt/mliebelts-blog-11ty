@@ -23,6 +23,9 @@ module.exports = (eleventyConfig) => {
 	eleventyConfig.addFilter("seriesOfBook", (allSeries, book) =>
 		allSeries.filter((series) => series.volumes.some((volume) => volume.book === book)));
 
+	// Most recently read series first
+	const lastRead = (series) => series.volumes.map((volume) => volume.book || "").sort().pop();
 	eleventyConfig.addFilter("seriesByState", (allSeries, state) =>
-		allSeries.filter((series) => series.state === state));
+		allSeries.filter((series) => series.state === state)
+			.sort((a, b) => lastRead(b).localeCompare(lastRead(a))));
 };

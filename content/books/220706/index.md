@@ -10,6 +10,7 @@ cover: "./nacht.png"
 isbn: "9783641095703"
 tags:
   - "fantasy"
+  - "reihe"
 
 ---
 ## Schullektüre

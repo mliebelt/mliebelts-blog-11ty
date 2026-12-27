@@ -9,6 +9,7 @@ cover: "./licht.png"
 isbn: "9783426464335"
 tags:
   - "krimi"
+  - "reihe"
 layout: layouts/post.njk
 
 ---

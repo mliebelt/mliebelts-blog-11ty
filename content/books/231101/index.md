@@ -10,6 +10,7 @@ cover: "./verachtung.jpg"
 isbn: "9783423413183"
 tags:
   - "thriller"
+  - "reihe"
 
 ---
 ## Scary und faszinierend

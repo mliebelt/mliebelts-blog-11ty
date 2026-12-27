@@ -9,6 +9,7 @@ cover: "./rabe.jpg"
 isbn: "9783732000258"
 tags:
   - "fantasy"
+  - "reihe"
 layout: layouts/post.njk
 ---
 ## Blue ist anders

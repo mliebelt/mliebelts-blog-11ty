@@ -10,6 +10,7 @@ cover: "./erloesung.jpg"
 isbn: "9783423407960"
 tags:
   - "thriller"
+  - "reihe"
 
 ---
 ## Der nächste Adler Olsen

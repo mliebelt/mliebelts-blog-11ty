@@ -39,5 +39,132 @@
 			{ "nr": 2, "title": "Submarin", "book": "260126" },
 			{ "nr": 3, "title": "Ultramarin" }
 		]
+	},
+	{
+		"id": "harry-potter",
+		"name": "Harry Potter",
+		"author": "J.K. Rowling",
+		"volumes": [
+			{ "nr": 1, "title": "Harry Potter und der Stein der Weisen", "book": "200808" },
+			{ "nr": 2, "title": "Harry Potter und die Kammer des Schreckens", "book": "200826" },
+			{ "nr": 3, "title": "Harry Potter und der Gefangene von Askaban", "book": "200924" },
+			{ "nr": 4, "title": "Harry Potter und der Feuerkelch", "book": "201005" },
+			{ "nr": 5, "title": "Harry Potter und der Orden des Phönix", "book": "201210" },
+			{ "nr": 6, "title": "Harry Potter und der Halbblutprinz" },
+			{ "nr": 7, "title": "Harry Potter und die Heiligtümer des Todes" }
+		]
+	},
+	{
+		"id": "winternacht",
+		"name": "Winternacht-Trilogie",
+		"author": "Katherine Arden",
+		"volumes": [
+			{ "nr": 1, "title": "Der Bär und die Nachtigall", "book": "220426" },
+			{ "nr": 2, "title": "Das Mädchen und der Winterkönig", "book": "220609" },
+			{ "nr": 3, "title": "Die Hexe und der Winterzauber", "book": "250609" }
+		]
+	},
+	{
+		"id": "schwarze-magier",
+		"name": "Die Gilde der schwarzen Magier",
+		"author": "Trudi Canavan",
+		"volumes": [
+			{ "nr": 1, "title": "Die Rebellin", "book": "210702" },
+			{ "nr": 2, "title": "Die Novizin", "book": "210728" },
+			{ "nr": 3, "title": "Die Meisterin", "book": "220108" }
+		]
+	},
+	{
+		"id": "carl-morck",
+		"name": "Carl Mørck, Sonderdezernat Q",
+		"author": "Jussi Adler-Olsen",
+		"volumes": [
+			{ "nr": 1, "title": "Erbarmen", "book": "230401" },
+			{ "nr": 2, "title": "Schändung", "book": "230428" },
+			{ "nr": 3, "title": "Erlösung", "book": "230703" },
+			{ "nr": 4, "title": "Verachtung", "book": "231101" },
+			{ "nr": 5, "title": "Erwartung" },
+			{ "nr": 6, "title": "Verheißung", "book": "250125" },
+			{ "nr": 7, "title": "Selfies" },
+			{ "nr": 8, "title": "Opfer 2117" },
+			{ "nr": 9, "title": "Natrium Chlorid" },
+			{ "nr": 10, "title": "Verraten" },
+			{ "nr": 11, "title": "Tote Seelen singen nicht" }
+		]
+	},
+	{
+		"id": "raven-boys",
+		"name": "Raven Boys",
+		"author": "Maggie Stiefvater",
+		"volumes": [
+			{ "nr": 1, "title": "Wen der Rabe ruft", "book": "240214" },
+			{ "nr": 2, "title": "Wer die Lilie träumt", "book": "240428" },
+			{ "nr": 3, "title": "Was die Spiegel wissen" },
+			{ "nr": 4, "title": "Wo das Dunkel schläft" }
+		]
+	},
+	{
+		"id": "otherland",
+		"name": "Otherland",
+		"author": "Tad Williams",
+		"volumes": [
+			{ "nr": 1, "title": "Stadt der goldenen Schatten", "book": "250104" },
+			{ "nr": 2, "title": "Fluß aus blauem Feuer", "book": "251227" },
+			{ "nr": 3, "title": "Berg aus schwarzem Glas" },
+			{ "nr": 4, "title": "Meer des silbernen Lichts" }
+		]
+	},
+	{
+		"id": "trisolaris",
+		"name": "Trisolaris-Trilogie",
+		"author": "Cixin Liu",
+		"volumes": [
+			{ "nr": 1, "title": "Die drei Sonnen", "book": "191223" },
+			{ "nr": 2, "title": "Der dunkle Wald", "book": "200712" },
+			{ "nr": 3, "title": "Jenseits der Zeit" }
+		]
+	},
+	{
+		"id": "eleria",
+		"name": "Eleria-Trilogie",
+		"author": "Ursula Poznanski",
+		"volumes": [
+			{ "nr": 1, "title": "Die Verratenen", "book": "250218" },
+			{ "nr": 2, "title": "Die Verschworenen" },
+			{ "nr": 3, "title": "Die Vernichteten", "book": "141215" }
+		]
+	},
+	{
+		"id": "fina-plank",
+		"name": "Mordgruppe, Fina Plank",
+		"author": "Ursula Poznanski",
+		"volumes": [
+			{ "nr": 1, "title": "Stille blutet", "book": "240610" },
+			{ "nr": 2, "title": "Böses Licht", "book": "240814" },
+			{ "nr": 3, "title": "Teufels Tanz" }
+		]
+	},
+	{
+		"id": "avogadro",
+		"name": "Avogadro Corp",
+		"author": "William Hertling",
+		"volumes": [
+			{ "nr": 1, "title": "Avogadro Corp", "book": "201017" },
+			{ "nr": 2, "title": "A.I. Apocalypse", "book": "210118" },
+			{ "nr": 3, "title": "Die letzte Firewall", "book": "210325" },
+			{ "nr": 4, "title": "Die Turing-Abweichung" }
+		]
+	},
+	{
+		"id": "all-souls",
+		"name": "All Souls",
+		"author": "Deborah Harkness",
+		"volumes": [
+			{ "nr": 1, "title": "Die Seelen der Nacht", "book": "211103" },
+			{ "nr": 2, "title": "Wo die Nacht beginnt", "book": "220706" },
+			{ "nr": 3, "title": "Das Buch der Nacht" },
+			{ "nr": 4, "title": "Bis ans Ende der Ewigkeit" },
+			{ "nr": 5, "title": "The Blackbird Oracle" }
+		]
 	}
 ]

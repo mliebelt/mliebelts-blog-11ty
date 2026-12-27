@@ -10,6 +10,7 @@ cover: "./dunkle-wald.png"
 isbn: "9783847906155"
 tags:
   - "sf"
+  - "reihe"
 ---
 ## Episches aus Trisolaris
 

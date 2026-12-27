@@ -10,6 +10,7 @@ cover: "./feuer.png"
 isbn: "978-3-608-96732-6"
 tags:
   - "fantasy"
+  - "reihe"
 reread: []
 ---
 

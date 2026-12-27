@@ -9,6 +9,7 @@ cover: "./winterzauber.png"
 isbn: "978-3-453-32159-5"
 tags:
   - "fantasy"
+  - "reihe"
 layout: layouts/post.njk
 
 ---

@@ -9,6 +9,7 @@ cover: "./verratenen.png"
 isbn: "9783732000135"
 tags:
   - "sf"
+  - "reihe"
 layout: layouts/post.njk
 
 ---
