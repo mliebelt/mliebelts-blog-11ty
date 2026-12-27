@@ -7,7 +7,7 @@ category: ""
 posttype: "book"
 author: "Maggie Stiefvater"
 cover: ""
-isbn: ""
+isbn: "9783785583302"
 tags:
   - "fantasy"
 reread: []

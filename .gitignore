@@ -5,3 +5,6 @@ package-lock.json
 .aider*
 .idea
 CLAUDE.md
+
+# Storygraph exports
+/*.csv

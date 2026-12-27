@@ -7,7 +7,7 @@ category: ""
 posttype: "book"
 author: "Brandon Sanderson"
 cover: ""
-isbn: ""
+isbn: "9783453267480"
 tags:
   - "fantasy"
 reread: []

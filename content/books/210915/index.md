@@ -5,7 +5,7 @@ layout: layouts/post.njk
 path: "/210915"
 category: "Category"
 posttype: "book"
-author: "Walter Tevis"
+author: "Karsten Dusse"
 cover: "./achtsam.png"
 isbn: "9783641238971"
 tags:

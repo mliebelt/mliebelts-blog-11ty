@@ -5,9 +5,9 @@ layout: layouts/post.njk
 path: "/260330"
 category: ""
 posttype: "book"
-author: "Michell Connelly"
+author: "Michael Connelly"
 cover: ""
-isbn: ""
+isbn: "9780316734950"
 tags:
   - "thriller"
 reread: []

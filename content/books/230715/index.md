@@ -11,6 +11,7 @@ isbn: "978-3-7891-4043-3"
 tags:
   - "roman"
 
+reread: ["2026-07-22"]
 ---
 ## Alle Jahre wieder
 

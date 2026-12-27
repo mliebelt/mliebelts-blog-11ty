@@ -7,7 +7,7 @@ category: ""
 posttype: "book"
 author: "Ursula Poznanski"
 cover: ""
-isbn: ""
+isbn: "9783785586143"
 tags:
   - "thriller"
   - "fantasy"

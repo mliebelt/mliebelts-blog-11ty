@@ -11,6 +11,7 @@ isbn: "978-3-7306-0976-7"
 tags:
   - "roman"
 
+reread: ["2026-08-23"]
 ---
 ## Negative Utopie
 

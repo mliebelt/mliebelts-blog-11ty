@@ -5,9 +5,9 @@ layout: layouts/post.njk
 path: "/260325"
 category: ""
 posttype: "book"
-author: "Yõko Ogawa"
+author: "Yōko Ogawa"
 cover: ""
-isbn: ""
+isbn: "9783954380138"
 tags:
   - "roman"
 reread: []

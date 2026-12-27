@@ -7,7 +7,7 @@ category: ""
 posttype: "book"
 author: "Marc Raabe"
 cover: ""
-isbn: ""
+isbn: "9783945386958"
 tags:
   - "thriller"
 reread: []

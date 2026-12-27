@@ -7,7 +7,7 @@ category: ""
 posttype: "book"
 author: "Caroline Wahl"
 cover: ""
-isbn: ""
+isbn: "9783832168032"
 tags:
   - "roman"
 reread: []

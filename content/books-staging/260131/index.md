@@ -7,7 +7,7 @@ category: ""
 posttype: "book"
 author: "Neil Gaiman"
 cover: ""
-isbn: ""
+isbn: "9780061139376"
 tags:
   - "fantasy"
 reread: []

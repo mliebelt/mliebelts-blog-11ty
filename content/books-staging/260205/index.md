@@ -7,7 +7,7 @@ category: ""
 posttype: "book"
 author: "Haylen Beck"
 cover: ""
-isbn: ""
+isbn: "9783423217644"
 tags:
   - "thriller"
 reread: []

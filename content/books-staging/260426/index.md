@@ -7,7 +7,7 @@ category: ""
 posttype: "book"
 author: "Andrzej Sapkowski"
 cover: ""
-isbn: ""
+isbn: "9783423247542"
 tags:
   - "fantasy"
 reread: []
