@@ -18,7 +18,7 @@ layout: layouts/base.njk
 
 		{%- for item in series | resolveSeries(collections.posts) | seriesOfBook(page.fileSlug) %}
 		<details class="series">
-			<summary>Reihe: {{ item.name }}, {{ item.read }} von {{ item.volumes.length }} gelesen{% if item.state == "dropped" %}, abgebrochen{% endif %}</summary>
+			<summary>Reihe: {{ item.name }}, {{ item.read }} von {{ item.total }} gelesen{% if item.state == "dropped" %}, abgebrochen{% endif %}</summary>
 			{% include "series-volumes.njk" %}
 			<p><a href="/reihen/#{{ item.id }}">Alle Reihen</a></p>
 		</details>

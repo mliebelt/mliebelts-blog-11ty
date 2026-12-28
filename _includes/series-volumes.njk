@@ -1,5 +1,8 @@
 <ul class="series-volumes">
 	{%- for volume in item.volumes %}
+	{%- if volume.gap %}
+	<li class="series-unread">{{ volume.gap }}</li>
+	{%- else %}
 	<li{% if not volume.read %} class="series-unread"{% endif %}>
 		<span class="series-nr">Band {{ volume.nr }}</span>
 		<span>
@@ -11,5 +14,6 @@
 			{%- if not volume.read %}<span class="wa-visually-hidden">, noch nicht gelesen</span>{% endif -%}
 		</span>
 	</li>
+	{%- endif %}
 	{%- endfor %}
 </ul>

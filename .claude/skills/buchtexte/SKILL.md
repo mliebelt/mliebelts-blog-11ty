@@ -79,6 +79,8 @@ ist ein eigener Eintrag mit eigener `id`.
   (am besten beim Verlag), nicht aus dem Gedächtnis. Frühere Bände, die schon im Blog sind, gleich verknüpfen.
 - Die Bände stehen in Lesereihenfolge. `nr` ist die Nummer des Verlags und kann davon abweichen.
   `note` ist ein optionaler Zusatz wie "Kurzroman".
+- **Sehr lange Reihe:** `"total": 26` angeben und nur einige Bände aufführen. Fehlende Nummern erscheinen
+  als "Bände 6 bis 11" und lassen sich später ergänzen.
 - Will Markus nicht weiterlesen, bekommt die Reihe `"dropped": true`. Das entscheidet Markus.
 - Erst zusammen mit dem Verschieben eintragen: Ein Verweis auf ein Buch, das noch in
   `content/books-staging` liegt, bricht den Build ab.

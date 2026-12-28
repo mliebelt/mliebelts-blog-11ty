@@ -99,7 +99,7 @@
 		"volumes": [
 			{ "nr": 1, "title": "Wen der Rabe ruft", "book": "240214" },
 			{ "nr": 2, "title": "Wer die Lilie träumt", "book": "240428" },
-			{ "nr": 3, "title": "Was die Spiegel wissen" },
+			{ "nr": 3, "title": "Was die Spiegel wissen", "book": "260406" },
 			{ "nr": 4, "title": "Wo das Dunkel schläft" }
 		]
 	},
@@ -189,6 +189,32 @@
 			{ "nr": 4, "title": "Wächter der Ewigkeit", "book": "210508" },
 			{ "nr": 5, "title": "Wächter des Morgen" },
 			{ "nr": 6, "title": "Die letzten Wächter" }
+		]
+	},
+	{
+		"id": "hexer",
+		"name": "Hexer-Saga",
+		"author": "Andrzej Sapkowski",
+		"volumes": [
+			{ "nr": 1, "title": "Das Erbe der Elfen", "book": "260426" },
+			{ "nr": 2, "title": "Die Zeit der Verachtung", "book": "260514" },
+			{ "nr": 3, "title": "Feuertaufe" },
+			{ "nr": 4, "title": "Der Schwalbenturm" },
+			{ "nr": 5, "title": "Die Dame vom See" }
+		]
+	},
+	{
+		"id": "harry-bosch",
+		"name": "Harry Bosch",
+		"author": "Michael Connelly",
+		"total": 26,
+		"volumes": [
+			{ "nr": 1, "title": "Schwarzes Echo" },
+			{ "nr": 2, "title": "Schwarzes Eis" },
+			{ "nr": 3, "title": "Die Frau im Beton" },
+			{ "nr": 4, "title": "Der letzte Coyote" },
+			{ "nr": 5, "title": "Das Comeback" },
+			{ "nr": 12, "title": "Echo Park", "book": "260330" }
 		]
 	}
 ]

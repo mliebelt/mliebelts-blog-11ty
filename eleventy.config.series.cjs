@@ -2,7 +2,23 @@
 //
 // Volumes are listed in reading order. "book" is the folder name in content/books and marks
 // a volume as read, "read": true does the same for a volume without a text in the blog.
+// "total" is for long series that are only partly listed: missing numbers are shown as gaps.
 // "nr" is the publisher's number. "dropped": true marks a series that will not be continued.
+
+// Adds an entry like "Bände 6 bis 11" wherever numbers are missing
+const withGaps = (volumes, total) => {
+	const rows = [];
+	let next = 1;
+	for (const volume of [...volumes, { nr: total + 1 }]) {
+		const last = volume.nr - 1;
+		if (last === next) rows.push({ gap: `Band ${next}` });
+		if (last > next) rows.push({ gap: `Bände ${next} bis ${last}` });
+		if (volume.title) rows.push(volume);
+		next = volume.nr + 1;
+	}
+	return rows;
+};
+
 module.exports = (eleventyConfig) => {
 	// Adds the state and the URLs of the books. Unknown books stop the build.
 	eleventyConfig.addFilter("resolveSeries", (allSeries, posts) => {
@@ -15,8 +31,9 @@ module.exports = (eleventyConfig) => {
 				return { ...volume, read: Boolean(volume.book || volume.read), url: urls.get(volume.book) };
 			});
 			const read = volumes.filter((volume) => volume.read).length;
-			const state = read === volumes.length ? "complete" : series.dropped ? "dropped" : "open";
-			return { ...series, volumes, read, state };
+			const total = series.total || volumes.length;
+			const state = read === total ? "complete" : series.dropped ? "dropped" : "open";
+			return { ...series, volumes: series.total ? withGaps(volumes, total) : volumes, total, read, state };
 		});
 	});
 

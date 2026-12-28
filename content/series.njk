@@ -20,7 +20,7 @@ Die grauen Bände habe ich noch nicht gelesen, die mit Link führen zum Text.</p
 {% for item in items %}
 <section class="series" id="{{ item.id }}">
 	<h3>{{ item.name }}</h3>
-	<p><a href="/authors/{{ item.author | customSlugify }}/">{{ item.author }}</a>, {{ item.read }} von {{ item.volumes.length }} gelesen</p>
+	<p><a href="/authors/{{ item.author | customSlugify }}/">{{ item.author }}</a>, {{ item.read }} von {{ item.total }} gelesen</p>
 	{% include "series-volumes.njk" %}
 </section>
 {% endfor %}
