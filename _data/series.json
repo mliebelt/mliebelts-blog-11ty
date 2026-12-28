@@ -110,7 +110,7 @@
 		"volumes": [
 			{ "nr": 1, "title": "Stadt der goldenen Schatten", "book": "250104" },
 			{ "nr": 2, "title": "Fluß aus blauem Feuer", "book": "251227" },
-			{ "nr": 3, "title": "Berg aus schwarzem Glas" },
+			{ "nr": 3, "title": "Berg aus schwarzem Glas", "book": "260602" },
 			{ "nr": 4, "title": "Meer des silbernen Lichts" }
 		]
 	},
@@ -215,6 +215,18 @@
 			{ "nr": 4, "title": "Der letzte Coyote" },
 			{ "nr": 5, "title": "Das Comeback" },
 			{ "nr": 12, "title": "Echo Park", "book": "260330" }
+		]
+	},
+	{
+		"id": "moerderisches-island",
+		"name": "Mörderisches Island",
+		"author": "Eva Björg Ægisdóttir",
+		"volumes": [
+			{ "nr": 1, "title": "Verschwiegen" },
+			{ "nr": 2, "title": "Verlogen" },
+			{ "nr": 3, "title": "Verborgen" },
+			{ "nr": 4, "title": "Verlassen", "book": "260621" },
+			{ "nr": 5, "title": "Verschworen" }
 		]
 	}
 ]

@@ -16,6 +16,9 @@ Gruppen von 3 bis 5 Büchern, immer von alt nach neu.
   nachgelesen wurde. Unsicheres im Entwurf markieren und nachfragen.
 - **Klappentexte nicht als eigenen Text ausgeben.** Mit eigenen Worten zusammenfassen. Ein kurzes
   Zitat ist möglich, wenn es als solches erkennbar ist ("Wie sagt doch Thalia: ...").
+- **Deutsche Ausgabe ist der Normalfall.** Markus liest auf Deutsch, solange er nichts anderes sagt.
+  Hat ein Buch in `content/books-staging` einen fremdsprachigen Titel, dann Titel, ISBN und Cover der
+  deutschen Ausgabe nehmen, sofern es eine gibt (bei Reihen möglichst dieselbe Ausgabe wie bisher).
 - **Nicht spoilern.** Ausgangslage und Konflikt ja, Auflösung nein.
 - Veröffentlicht wird erst, wenn Markus die Texte freigegeben hat.
 
