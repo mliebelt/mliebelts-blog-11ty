@@ -65,7 +65,7 @@ Vor dem ersten Entwurf einer Sitzung zwei bis drei Texte als Stilprobe lesen, zu
 ### 3. Tags vergeben
 
 Ein Genre pro Buch, höchstens zwei. Vorhandene Tags verwenden:
-`fantasy`, `roman`, `krimi`, `thriller`, `sf`, `sachbuch`, `kinder`, `jugend`.
+`fantasy`, `roman`, `krimi`, `thriller`, `horror`, `sf`, `sachbuch`, `kinder`, `jugend`.
 Zusätzlich `reihe`, wenn das Buch zu einer Reihe gehört (dann auch Schritt 4).
 
 Neue Tags nur nach Rückfrage. Vorschläge zusammen mit den Entwürfen zeigen.
